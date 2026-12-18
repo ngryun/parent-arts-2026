@@ -71,6 +71,13 @@ h2::before{content:"";width:5px;height:18px;border-radius:3px;background:var(--b
 .card li b{color:var(--green)}
 .card li{font-size:14.5px;padding-left:16px;position:relative}
 .card li::before{content:"";position:absolute;left:3px;top:9px;width:6px;height:6px;border-radius:50%;background:var(--blue)}
+.staff{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.person{background:var(--bg);border-radius:14px;padding:13px 14px}
+.person .role{display:inline-block;font-size:11.5px;font-weight:700;color:#fff;border-radius:6px;padding:2px 8px;background:var(--blue)}
+.person .r1{background:var(--navy)} .person .r2{background:var(--blue)} .person .r3{background:var(--green)} .person .r4{background:var(--red)}
+.person b{display:block;font-size:17px;font-weight:800;margin-top:6px;letter-spacing:-.3px}
+.person p{font-size:13px;color:var(--mute);margin-top:2px;line-height:1.4}
+.staff-note{font-size:13px;color:var(--mute);margin-top:10px}
 .contact{margin:22px 20px 0;background:var(--navy);color:#fff;border-radius:16px;padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
 .contact .t{font-size:13px;color:#c5d3f5}
 .contact .n{font-size:17px;font-weight:800;margin-top:2px}
@@ -101,14 +108,14 @@ footer img{width:120px}
 
   <div class="facts">
     <div class="fact"><span class="k">일시</span><span class="v">2026. 12. 20.(일) 09:00 ~ 21:40<small>당일 일정</small></span></div>
-    <div class="fact"><span class="k">집결</span><span class="v">고성종합운동장 <b>08:50</b>까지<small>해산도 같은 장소</small></span><a class="map" href="https://map.naver.com/p/search/%EA%B3%A0%EC%84%B1%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5" target="_blank" rel="noopener">지도</a></div>
+    <div class="fact"><span class="k">집결</span><span class="v">고성종합운동장 <b>08:50</b>까지<small>버스 08:30부터 대기 · 추우면 먼저 타서 기다리세요</small></span><a class="map" href="https://map.naver.com/p/search/%EA%B3%A0%EC%84%B1%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5" target="_blank" rel="noopener">지도</a></div>
     <div class="fact hl"><span class="k">공연</span><span class="v">뮤지컬 〈겨울왕국〉 15:00<small>샤롯데씨어터(잠실)</small></span><a class="map" href="https://map.naver.com/p/search/%EC%83%A4%EB%A1%AF%EB%8D%B0%EC%94%A8%EC%96%B4%ED%84%B0" target="_blank" rel="noopener">지도</a></div>
   </div>
 
   <section>
     <h2>하루 일정</h2>
     <ol class="tl">
-      <li class="move"><div class="time"><b>09:00</b><span>~11:20</span></div><i class="dot"></i><div class="body"><div class="ttl"><span class="tag">이동</span>고성종합운동장 집결 및 출발</div><p>프로그램 및 안전수칙 안내 · 휴게소 정차 1회(홍천휴게소)</p></div></li>
+      <li class="move"><div class="time"><b>09:00</b><span>~11:20</span></div><i class="dot"></i><div class="body"><div class="ttl"><span class="tag">이동</span>고성종합운동장 집결 및 출발</div><p>버스는 08:30부터 대기해요. 추우시면 먼저 탑승해 계셔도 됩니다</p><p>프로그램 및 안전수칙 안내 · 휴게소 정차 1회(홍천휴게소)</p></div></li>
       <li class="meal"><div class="time"><b>11:20</b><span>~12:20</span></div><i class="dot"></i><div class="body"><div class="ttl"><span class="tag">식사</span>점심 식사</div><p>미미옥(샤브샤브)</p><a class="link" href="https://naver.me/FdqTD6RG" target="_blank" rel="noopener">식당 위치 보기</a></div></li>
       <li class="move"><div class="time"><b>12:20</b><span>~12:40</span></div><i class="dot"></i><div class="body"><div class="ttl"><span class="tag">이동</span>롯데월드타워로 이동</div><p>14:20 집결 장소 안내</p></div></li>
       <li class="free"><div class="time"><b>12:40</b><span>~14:20</span></div><i class="dot"></i><div class="body"><div class="ttl"><span class="tag">체험</span>자녀와 함께하는 자유시간</div><p>롯데월드타워·롯데월드몰, 크리스마스마켓</p><p class="em">14:20 롯데월드타워 집결 장소로 모여 주세요</p></div></li>
@@ -128,6 +135,17 @@ footer img{width:120px}
       <div class="card"><h3>준비물</h3><ul><li>따뜻한 옷차림과 편한 신발</li><li>개인 상비약</li><li>식사와 간식은 모두 제공됩니다</li></ul></div>
       <div class="card"><h3>유의사항</h3><ul><li>자유시간 후 <b>14:20까지 롯데월드타워 집결 장소</b>로 모여 주세요. 공연장까지는 다 함께 걸어서 이동해요</li><li>버스는 현장에 머물 수 없어요. 필요한 소지품은 꼭 챙겨서 내려 주세요</li><li>공연 중 촬영·녹음은 금지되며, 늦으면 입장이 제한될 수 있어요</li><li>상세 일정은 현지 사정에 따라 바뀔 수 있어요</li></ul></div>
     </div>
+  </section>
+
+  <section>
+    <h2>함께하는 분들</h2>
+    <div class="staff">
+      <div class="person"><span class="role r1">인솔 총괄</span><b>남궁연</b><p>일정 변경, 비상 상황</p></div>
+      <div class="person"><span class="role r2">인솔 부총괄</span><b>권종순</b><p>아이 생활지도, 자유시간 중 도움</p></div>
+      <div class="person"><span class="role r3">인솔</span><b>임병철</b><p>인원 확인, 집결·버스 탑승</p></div>
+      <div class="person"><span class="role r4">보건·응급</span><b>이완옥</b><p>아프거나 다쳤을 때</p></div>
+    </div>
+    <p class="staff-note">여행사 인솔자도 함께해요. 도움이 필요하면 가까운 분께 언제든 말씀해 주세요.</p>
   </section>
 
   <div class="contact">
